@@ -19,15 +19,6 @@
 #include "inotify/inotify.h"
 #include "../fs/mount.h"
 
-#ifdef CONFIG_KSU_SUSFS
-/* Upstream 5.10 defines this in fsnotify_backend.h; 4.9 does not. */
-static inline __u32 inotify_mark_user_mask(struct fsnotify_mark *fsn_mark)
-{
-	return fsn_mark->mask & (IN_ALL_EVENTS | IN_UNMOUNT | IN_ONLYDIR |
-				 IN_DONT_FOLLOW | IN_EXCL_UNLINK);
-}
-#endif
-
 
 #if defined(CONFIG_PROC_FS)
 
