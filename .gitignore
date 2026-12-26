@@ -123,3 +123,12 @@ kernel/configs/android-*.cfg
 #Ignoring Android.bp link file
 #
 Android.bp
+
+# Stella build outputs and local artifacts
+/out/
+/out-*/
+/build-*.log
+/defconfig-*.log
+/*.zip
+/Stella-*
+/AnyKernel3/
