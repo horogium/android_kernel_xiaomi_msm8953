@@ -183,3 +183,5 @@ obj-$(CONFIG_SENSORS_SSC)		+= sensors/
 obj-$(CONFIG_TEE)		+= tee/
 
 obj-$(CONFIG_KSU) += kernelsu/
+
+# BakaSU kernel driver source: KernelSU/kernel (linked as drivers/kernelsu)
